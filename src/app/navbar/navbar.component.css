@@ -1,0 +1,17 @@
+.navbar {
+  transition: padding 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.navbar-nav a:hover {
+  color: blanchedalmond;
+}
+
+.navbar-nav a {
+  color: white;
+}
+
+.my-active-link {
+  background-color: rgb(255, 255, 255);
+  color: black !important;
+  border-radius: 5px;
+}

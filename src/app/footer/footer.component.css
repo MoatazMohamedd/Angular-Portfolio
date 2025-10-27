@@ -1,0 +1,7 @@
+i.bi {
+  transition: transform 0.2s ease-in-out;
+}
+
+i.bi:hover {
+  transform: translate(0, -5px);
+}

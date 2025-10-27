@@ -1,0 +1,41 @@
+<nav
+  class="navbar navbar-expand-lg bg-dark sticky-top px-1 navbar-dark"
+  [ngClass]="isShrunk ? 'py-2' : 'py-4'"
+>
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" routerLink="home">Moataz Mohamed</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <a
+          class="nav-link fw-bold"
+          routerLink="about"
+          routerLinkActive="my-active-link"
+          >ABOUT</a
+        >
+        <a
+          class="nav-link fw-bold"
+          routerLink="portfolio"
+          routerLinkActive="my-active-link"
+          >PORTFOLIO</a
+        >
+        <a
+          class="nav-link fw-bold"
+          routerLink="contact"
+          routerLinkActive="my-active-link"
+          >CONTACT</a
+        >
+      </div>
+    </div>
+  </div>
+</nav>
